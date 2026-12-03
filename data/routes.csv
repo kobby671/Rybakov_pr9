@@ -1,0 +1,10 @@
+﻿method;path;controller;action
+GET;/;HomeController;index
+GET;/catalog;CatalogController;index
+GET;/catalog/{id};CatalogController;show
+GET;/about;HomeController;about
+GET;/missing;ErrorController;notFound
+GET;/cart;CartController;index
+POST;/cart/add;CartController;add
+POST;/cart/update;CartController;update
+POST;/cart/remove;CartController;remove

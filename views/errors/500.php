@@ -1,0 +1,1 @@
+<section class="error-page"><span class="error-code">500</span><h1>Ошибка приложения</h1><p>Не удалось обработать запрос. Проверьте настройки проекта и файлы данных.</p><a class="button" href="/">На главную</a></section>

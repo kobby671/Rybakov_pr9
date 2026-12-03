@@ -1,0 +1,13 @@
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local environment and logs
+.env
+*.log
+
+# Dependencies (not used in this project)
+/vendor/
+/node_modules/

@@ -1,0 +1,1 @@
+<section class="error-page"><span class="error-code">404</span><h1>Страница не найдена</h1><p>Такого адреса нет в таблице маршрутов. Проверьте URL или вернитесь на главную страницу.</p><a class="button" href="/">На главную</a></section>
